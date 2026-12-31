@@ -51,7 +51,7 @@
 
 <div align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=Hazem-0&theme=dark&hide_border=false&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Hazem-0&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" height="165" alt="Top Languages" />
+  
 </div>
 
 <br>
